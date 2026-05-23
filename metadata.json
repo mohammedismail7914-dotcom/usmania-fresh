@@ -1,0 +1,6 @@
+{
+  "name": "Usmania Fresh",
+  "description": "Premium retail and fresh grocery experience with offline cart, interactive loyalty system, and real-time order tracking",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
